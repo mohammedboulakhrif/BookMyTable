@@ -1,0 +1,10 @@
+// Routes
+app.use('/api/auth', require('./routes/auth'));
+app.use('/api/restaurants', require('./routes/restaurants'));
+app.use('/api/reservations', require('./routes/reservations'));
+app.use('/api/menus', require('./routes/menus'));
+app.use('/api/orders', require('./routes/orders'));
+app.use('/api/delivery-orders', require('./routes/deliveryOrders'));
+app.use('/api/employees', require('./routes/employees'));
+app.use('/api/shifts', require('./routes/shifts'));
+app.use('/api/leave-requests', require('./routes/leaveRequests')); 
